@@ -517,3 +517,4 @@ footer { padding-bottom: 86px; }
 .xp .role { font-size: 22px; }
 .xp .org { color: var(--ink); font-weight: 500; }
 @media (max-width: 960px) { .xp .role { font-size: 21px; } }
+@media (min-width: 961px) { .xp li { grid-template-columns: minmax(0,1.3fr) minmax(0,1fr) 170px; } .xp .when { text-align: right; } }
