@@ -510,3 +510,4 @@ footer { padding-bottom: 86px; }
 @media (max-width: 640px) {
   .photos.awards figure:nth-child(3) { height: 210px; }
 }
+.xp .role small { display: block; font-family: var(--body); font-size: 15px; color: var(--soft); margin-top: 4px; }
