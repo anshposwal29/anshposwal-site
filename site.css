@@ -511,3 +511,9 @@ footer { padding-bottom: 86px; }
   .photos.awards figure:nth-child(3) { height: 210px; }
 }
 .xp .role small { display: block; font-family: var(--body); font-size: 15px; color: var(--soft); margin-top: 4px; }
+/* Experience: grouped by time, smaller titles, stronger organisations */
+.xp-label { font-size: 13px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--green); margin: 0 0 10px; }
+.xp + .xp-label { margin-top: 44px; }
+.xp .role { font-size: 22px; }
+.xp .org { color: var(--ink); font-weight: 500; }
+@media (max-width: 960px) { .xp .role { font-size: 21px; } }
