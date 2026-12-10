@@ -544,7 +544,7 @@ footer { padding-bottom: 86px; }
 .feature .fig { padding-left: 80px; padding-right: 80px; }
 @media (max-width: 960px) { .feature .fig { padding-left: 20px; padding-right: 20px; } .feature .fig img { width: 100%; min-width: 600px; } }
 .cap a { color: var(--green); font-weight: 600; text-underline-offset: 3px; }
-.kicker { font-size: 28px; color: var(--ink); margin-bottom: 6px; }
+.kicker { font-size: 28px; color: var(--green); margin-bottom: 6px; }
 .tag { font-size: 19px; color: var(--soft); }
 @media (max-width: 640px) { .kicker { font-size: 22px; } }
 .legend { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 28px; margin: 14px 0 4px; font-size: 14.5px; color: var(--soft); }
