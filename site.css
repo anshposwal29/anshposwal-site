@@ -541,3 +541,6 @@ footer { padding-bottom: 86px; }
 .xp-label { font-family: var(--display); font-style: italic; font-size: 20px; font-weight: 400; letter-spacing: 0; text-transform: none; color: var(--soft); }
 .courselist li.sub { font-family: var(--display); font-style: italic; font-size: 16px; font-weight: 400; letter-spacing: 0; text-transform: none; color: var(--soft); }
 .xp .role i { background: none; padding: 0; font-family: var(--display); font-style: italic; font-size: 17px; font-weight: 400; letter-spacing: 0; text-transform: none; color: var(--green); }
+.feature .fig { padding-left: 80px; padding-right: 80px; }
+@media (max-width: 960px) { .feature .fig { padding-left: 20px; padding-right: 20px; } .feature .fig img { width: 100%; min-width: 600px; } }
+.cap a { color: var(--green); font-weight: 600; text-underline-offset: 3px; }
