@@ -71,7 +71,7 @@ The pill fixed at the bottom of the page opens a list of every paper and every c
 
 ## Design
 
-- Type: Instrument Serif for headings and numbers, Hanken Grotesk for everything else (Google Fonts).
+- Type: Newsreader for headings and numbers, Hanken Grotesk for everything else (Google Fonts).
 - Colour: warm paper background `#f3f0e8`, near-black text, Dartmouth green `#00693e` for links and labels, deep green `#0c3b28` for the dark panels and footer.
 - One accent colour only. Charts keep their own colours.
 
