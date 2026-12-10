@@ -535,3 +535,9 @@ footer { padding-bottom: 86px; }
 /* Newsreader is wider than Instrument Serif: smaller quote text */
 .book q { font-size: clamp(20px, 1.85vw, 27px); line-height: 1.15; letter-spacing: -0.005em; }
 @media (max-width: 640px) { .book q { font-size: 24px; } }
+/* No small-caps eyebrow labels: metadata sits under the title as a quiet italic line */
+.tag { font-family: var(--display); font-style: italic; font-size: 17px; font-weight: 400; letter-spacing: 0; text-transform: none; color: var(--muted); margin: -4px 0 12px; }
+.kicker { font-family: var(--display); font-style: italic; font-size: 19px; font-weight: 400; letter-spacing: 0; text-transform: none; color: var(--soft); }
+.xp-label { font-family: var(--display); font-style: italic; font-size: 20px; font-weight: 400; letter-spacing: 0; text-transform: none; color: var(--soft); }
+.courselist li.sub { font-family: var(--display); font-style: italic; font-size: 16px; font-weight: 400; letter-spacing: 0; text-transform: none; color: var(--soft); }
+.xp .role i { background: none; padding: 0; font-family: var(--display); font-style: italic; font-size: 17px; font-weight: 400; letter-spacing: 0; text-transform: none; color: var(--green); }
