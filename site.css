@@ -160,7 +160,7 @@ h2 { font-family: var(--display); font-weight: 400; font-size: clamp(44px, 5.4vw
 .book q { font-family: var(--display); font-size: clamp(26px, 2.5vw, 35px); line-height: 1.1; letter-spacing: -0.01em; quotes: "\201C" "\201D"; }
 .sheet.t1 { background: var(--green-deep); color: #f3f0e8; }
 .sheet.t2 { background: #e3ddcb; }
-.sheet.t3 { background: var(--card); align-items: center; justify-content: center; }
+.sheet.t3 { background: var(--card); }
 .sheet.t4 { background: #c9dccf; }
 .sheet.t5 { background: var(--ink); color: #f3f0e8; }
 .chain { list-style: none; display: flex; flex-direction: column; align-items: center; gap: 0; font-size: 15px; font-weight: 600; }
