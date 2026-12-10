@@ -532,3 +532,6 @@ footer { padding-bottom: 86px; }
 .courselist em::before { content: "· "; }
 .courselist li.sub { display: block; font-size: 12px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--green); padding: 14px 0 4px; }
 .courselist li.sub:first-child { padding-top: 4px; }
+/* Newsreader is wider than Instrument Serif: smaller quote text */
+.book q { font-size: clamp(20px, 1.85vw, 27px); line-height: 1.15; letter-spacing: -0.005em; }
+@media (max-width: 640px) { .book q { font-size: 24px; } }
