@@ -519,3 +519,14 @@ footer { padding-bottom: 86px; }
 @media (max-width: 960px) { .xp .role { font-size: 21px; } }
 @media (min-width: 961px) { .xp li { grid-template-columns: minmax(0,1.3fr) minmax(0,1fr) 170px; } .xp .when { text-align: right; } }
 .figbox svg.hd { width: 100%; height: auto; display: block; background: #fff; }
+/* Coursework as three dropdowns, one per track */
+.track { border-bottom: 1px solid var(--line); }
+.track:first-child { margin-top: -6px; }
+.track summary { list-style: none; cursor: pointer; display: flex; align-items: baseline; gap: 12px; padding: 10px 0; font-family: var(--display); font-size: 22px; line-height: 1.2; }
+.track summary::-webkit-details-marker { display: none; }
+.track summary::after { content: "+"; margin-left: auto; font-family: var(--body); font-size: 20px; color: var(--green); }
+.track[open] summary::after { content: "−"; }
+.track summary span { font-family: var(--body); font-size: 13px; color: var(--muted); }
+.track .courselist { columns: 1; padding: 0 0 14px; }
+.courselist em { font-style: normal; font-size: 13px; color: var(--muted); margin-left: 6px; white-space: nowrap; }
+.courselist em::before { content: "· "; }
