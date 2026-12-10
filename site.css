@@ -530,3 +530,5 @@ footer { padding-bottom: 86px; }
 .track .courselist { columns: 1; padding: 0 0 14px; }
 .courselist em { font-style: normal; font-size: 13px; color: var(--muted); margin-left: 6px; white-space: nowrap; }
 .courselist em::before { content: "· "; }
+.courselist li.sub { display: block; font-size: 12px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--green); padding: 14px 0 4px; }
+.courselist li.sub:first-child { padding-top: 4px; }
