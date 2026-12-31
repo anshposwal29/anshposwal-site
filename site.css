@@ -561,3 +561,9 @@ footer { padding-bottom: 86px; }
 .nums div { padding: 36px 22px; min-width: 0; }
 .nums b { font-size: clamp(44px, 4.4vw, 68px); white-space: nowrap; }
 #life .army { margin-top: 40px; }
+/* Corner marks: where and when, in the heading serif */
+.text { position: relative; }
+.mark { position: absolute; top: 26px; right: 30px; font-family: var(--display); font-size: 20px; color: var(--green); letter-spacing: 0; white-space: nowrap; }
+.feature .text .mark { top: 30px; right: 40px; }
+.text h3, .text h4 { padding-right: 120px; }
+@media (max-width: 640px) { .mark { position: static; display: block; margin-bottom: 6px; } .text h3, .text h4 { padding-right: 0; } }
