@@ -567,3 +567,4 @@ footer { padding-bottom: 86px; }
 .feature .text .mark { top: 30px; right: 40px; }
 .text h3, .text h4 { padding-right: 120px; }
 @media (max-width: 640px) { .mark { position: static; display: block; margin-bottom: 6px; } .text h3, .text h4 { padding-right: 0; } }
+.nums b { font-size: clamp(40px, 3.8vw, 60px); }
