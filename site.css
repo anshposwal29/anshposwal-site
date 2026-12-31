@@ -555,3 +555,9 @@ footer { padding-bottom: 86px; }
 .feature .second h4 { font-family: var(--display); font-weight: 400; font-size: 25px; line-height: 1.15; margin: 14px 0 10px; }
 .feature .second p { font-size: 15.5px; }
 @media (max-width: 960px) { .feature .top.pair { grid-template-columns: 1fr; } .feature .top.pair .second { border-left: 0; border-top: 1px solid var(--line); } }
+/* Fixes from the 30 Dec review */
+.feature + .feature, .feature + .withfig, .withfig + .feature { margin-top: 24px; }
+.nums { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; }
+.nums div { padding: 36px 22px; min-width: 0; }
+.nums b { font-size: clamp(44px, 4.4vw, 68px); white-space: nowrap; }
+#life .army { margin-top: 40px; }
