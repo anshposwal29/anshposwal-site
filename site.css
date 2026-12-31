@@ -549,3 +549,9 @@ footer { padding-bottom: 86px; }
 @media (max-width: 640px) { .kicker { font-size: 22px; } }
 .legend { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 28px; margin: 14px 0 4px; font-size: 14.5px; color: var(--soft); }
 .legend span { display: inline-flex; align-items: center; gap: 8px; }
+/* Polymarket: one card, two studies side by side, the network figure below */
+.feature .top.pair { grid-template-columns: 1.25fr 1fr; }
+.feature .top.pair .second { border-left: 1px solid var(--line); justify-content: flex-start; }
+.feature .second h4 { font-family: var(--display); font-weight: 400; font-size: 25px; line-height: 1.15; margin: 14px 0 10px; }
+.feature .second p { font-size: 15.5px; }
+@media (max-width: 960px) { .feature .top.pair { grid-template-columns: 1fr; } .feature .top.pair .second { border-left: 0; border-top: 1px solid var(--line); } }
